@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "NUNEATON SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+  "adres": "Tytusa Chałubińskiego 8/0, 00-613 Warszawa",
+  "data": "2018-06-14",
+  "numer_dokumentu": "FA/4/2018",
+  "wartość": "1580058.00",
+  "NIP": "5252690805",
+  "kupujący_nazwa": "SREBRNA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+  "kupujący_adres": "Aleje Jerozolimskie 125/127, 02-057 Warszawa",
+  "kupujący_NIP": "5221009522",
+  "IBAN": "65-11402062-0000-3170-9100-1001",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2018-06-21",
+  "produkty": [
+    {
+      "nazwa": "REFAKTURA KOSZTÓW",
+      "ilość": 1,
+      "netto": 1284600.00,
+      "vat": 23,
+      "brutto": 1580058.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": true,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "średnia",
+    "inne": "duży kontrast, wyraźny podział kolumn, powielony layout z wcześniejszej faktury w wyższej rozdzielczości",
+    "rozdzielczość": "1200x675"
+  }
+}

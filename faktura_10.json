@@ -1,0 +1,40 @@
+{
+  "nazwa_podmiotu": "pomoc faktura-online.pl",
+  "adres": "Ciesniata 16/4, 02-439 Warszawa",
+  "data": "2018-05-21",
+  "numer_dokumentu": "8/05/2018",
+  "wartość": "84.87",
+  "NIP": "3336664555",
+  "kupujący_nazwa": "Przykładowy kontrahent",
+  "kupujący_adres": "Kościelna 17, 01-234 Warszawa",
+  "kupujący_NIP": "9879879898",
+  "IBAN": "11 2222 3333 4444 5555 6666 7777",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2018-05-28",
+  "produkty": [
+    {
+      "nazwa": "usługa 1",
+      "ilość": 1,
+      "netto": 14.00,
+      "vat": 23,
+      "brutto": 17.22
+    },
+    {
+      "nazwa": "usługa 2",
+      "ilość": 1,
+      "netto": 55.00,
+      "vat": 23,
+      "brutto": 67.65
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": true,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo niska",
+    "inne": "druk komputerowy, wartości pozycji faktur małą czcionką, prosty szablon faktury wygenerowany z systemu",
+    "rozdzielczość": "838x593"
+  }
+}

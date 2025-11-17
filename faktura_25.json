@@ -1,0 +1,40 @@
+{
+  "nazwa_podmiotu": "JP Consulting Jędrzej Pompka",
+  "adres": "Sezamkowa 13, Warszawa 01-234",
+  "data": "2018-02-06",
+  "numer_dokumentu": "FV/123/2018/02",
+  "wartość": "12340.59",
+  "NIP": "987-654-32-10",
+  "kupujący_nazwa": "Jakaś Sp. z o.o.",
+  "kupujący_adres": "Kowalskiego 1a/23, Kraków 67-890",
+  "kupujący_NIP": "123-456-78-90",
+  "IBAN": "PL521050144510000009012345678",
+  "metoda_płatności": "Transfer",
+  "termin_płatności": "2018-02-20",
+  "produkty": [
+    {
+      "nazwa": "Elektronika do rakiety",
+      "ilość": 21,
+      "netto": 9933.00,
+      "vat": 23,
+      "brutto": 12217.59
+    },
+    {
+      "nazwa": "Usługa transportowa",
+      "ilość": 1,
+      "netto": 100.00,
+      "vat": 23,
+      "brutto": 123.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo wysoka",
+    "inne": "faktura zawiera branding 'Fake Company Logo', format dwujęzyczny (PL/EN), przejrzysty układ tabeli, podpisy wystawiającego i odbiorcy, pełne dane płatności z IBAN i SWIFT",
+    "rozdzielczość": "1086x768"
+  }
+}

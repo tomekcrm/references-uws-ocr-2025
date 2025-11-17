@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Edutech Expert Sp. z o.o.",
+  "adres": "ul. Ostrobramska 101/210, 04-041 Warszawa",
+  "data": "2023-02-01",
+  "numer_dokumentu": "FV 5/1/2023",
+  "wartość": "5549.00",
+  "NIP": "1133028015",
+  "kupujący_nazwa": "[DANE UKRYTE]",
+  "kupujący_adres": "[DANE UKRYTE]",
+  "kupujący_NIP": "[DANE UKRYTE]",
+  "IBAN": "27 1140 2004 0000 3102 8099 3017",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2023-02-01",
+  "produkty": [
+    {
+      "nazwa": "Shining 3D EinStar - ręczny, kolorowy skaner 3D, polecany dla edukacji",
+      "ilość": 1,
+      "netto": 4511.38,
+      "vat": 23,
+      "brutto": 5549.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo wysoka",
+    "inne": "częściowe zamazanie danych nabywcy, jasny układ, wyraźna tabelka podsumowania, pełna kwota wpisana słownie, zawiera BDO i NIP sprzedawcy",
+    "rozdzielczość": "914x768"
+  }
+}

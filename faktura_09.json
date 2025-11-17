@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Superhobby Dom i Ogród Sp. z o.o.",
+  "adres": "Al. Krakowska 102, 02-180 Warszawa, POLSKA",
+  "data": "2012-12-04",
+  "numer_dokumentu": "120121204114387",
+  "wartość": "349.00",
+  "NIP": "5261034012",
+  "kupujący_nazwa": "Pan Zdzisław Jurkowiecz",
+  "kupujący_adres": "Związkowska 17/68, PL-43-100 Tychy",
+  "kupujący_NIP": "",
+  "IBAN": "",
+  "metoda_płatności": "gotówka + karta płatnicza",
+  "termin_płatności": "",
+  "produkty": [
+    {
+      "nazwa": "Młotowiertarka",
+      "ilość": 1,
+      "netto": 283.74,
+      "vat": 23,
+      "brutto": 349.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": true,
+    "artefakty_skanu": true,
+    "tekst_na_obrazie": true,
+    "czytelność": "średnia",
+    "inne": "stempel sklepu, podpis odręczny, logo OBI, drobne przebarwienia i zakłócenia w tle",
+    "rozdzielczość": "900x648"
+  }
+}

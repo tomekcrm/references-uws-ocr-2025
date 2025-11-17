@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Superhobby Market Budowlany Sp. z o.o.",
+  "adres": "al. Krakowska 102, 02-180 Warszawa, Polska",
+  "data": "2020-08-18",
+  "numer_dokumentu": "FV/12008130845",
+  "wartość": "71.98",
+  "NIP": "951-10-08-094",
+  "kupujący_nazwa": "Fundacja Lead Group",
+  "kupujący_adres": "ul. 27-go Stycznia 9, 34-120 Andrychów, Polska",
+  "kupujący_NIP": "5512642052",
+  "IBAN": "",
+  "metoda_płatności": "gotówka",
+  "termin_płatności": "",
+  "produkty": [
+    {
+      "nazwa": "G.pół.Bergen w.60x60",
+      "ilość": 1,
+      "netto": 58.52,
+      "vat": 23,
+      "brutto": 71.98
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": true,
+    "tekst_na_obrazie": true,
+    "czytelność": "wysoka",
+    "inne": "tło z grafikami narzędzi, duże półprzezroczyste logo OBI, typowy layout detalicznej faktury OBI, kod kreskowy, numer kasy",
+    "rozdzielczość": "768x1024"
+  }
+}

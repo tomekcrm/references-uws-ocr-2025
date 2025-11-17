@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "ABA SA",
+  "adres": "Kręta 12/8666, 23-560 Kraków",
+  "data": "2023-11-21",
+  "numer_dokumentu": "FZ-206/23",
+  "wartość": "430.50",
+  "NIP": "1190900143",
+  "kupujący_nazwa": "Firma ABC",
+  "kupujący_adres": "Handlowa 12/8, 23-600 Kraków",
+  "kupujący_NIP": "1512281422",
+  "IBAN": "",
+  "metoda_płatności": "gotówka",
+  "termin_płatności": "2023-11-21",
+  "produkty": [
+    {
+      "nazwa": "T1",
+      "ilość": 1,
+      "netto": 350.00,
+      "vat": 23,
+      "brutto": 430.50
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo wysoka",
+    "inne": "faktura z systemem KSeF, widoczny numer KSeF: 1512281422-20231122-DA8D07970C47-F0, układ monochromatyczny, kod kreskowy",
+    "rozdzielczość": "768x790"
+  }
+}

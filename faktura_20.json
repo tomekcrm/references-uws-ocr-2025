@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Superhobby Market Budowlany Sp. z o.o.",
+  "adres": "al. Krakowska 102, 02-180 Warszawa, Polska",
+  "data": "2020-08-07",
+  "numer_dokumentu": "FV/12008051524",
+  "wartość": "287.92",
+  "NIP": "951-10-08-094",
+  "kupujący_nazwa": "Fundacja Lead Group",
+  "kupujący_adres": "ul. 27-go Stycznia 9, 34-120 Andrychów, Polska",
+  "kupujący_NIP": "5512642052",
+  "IBAN": "42 1140 1010 0000 4272 2864 3091",
+  "metoda_płatności": "karta płatnicza",
+  "termin_płatności": "",
+  "produkty": [
+    {
+      "nazwa": "G pol Bergen 60x60",
+      "ilość": 4,
+      "netto": 234.08,
+      "vat": 23,
+      "brutto": 287.92
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "średnia",
+    "inne": "logo OBI, stempel TOWAR WYDANO, typowy format paragonu detalicznego z fakturą, kod kreskowy, numer kasy",
+    "rozdzielczość": "768x1024"
+  }
+}

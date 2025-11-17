@@ -1,0 +1,61 @@
+{
+  "nazwa_podmiotu": "POMOC FAKTURY.PL",
+  "adres": "Kościuszki 45/15, 01-010 Opole",
+  "data": "2018-03-15",
+  "numer_dokumentu": "7/03-2018",
+  "wartość": "824.10",
+  "NIP": "112-112-12-12",
+  "kupujący_nazwa": "AVANO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+  "kupujący_adres": "ul. Ciesnio 16/4, 02-493 Warszawa",
+  "kupujący_NIP": "7010727497",
+  "IBAN": "1122 3333 4444 5555 6666 7777",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2018-03-29",
+  "produkty": [
+    {
+      "nazwa": "towar1",
+      "ilość": 1,
+      "netto": 100.0,
+      "vat": 23,
+      "brutto": 123.0
+    },
+    {
+      "nazwa": "usługa1",
+      "ilość": 1,
+      "netto": 100.0,
+      "vat": 23,
+      "brutto": 123.0
+    },
+    {
+      "nazwa": "usługa3",
+      "ilość": 5,
+      "netto": 10.00,
+      "vat": 23,
+      "brutto": 61.50
+    },
+    {
+      "nazwa": "produkt1",
+      "ilość": 6,
+      "netto": 30.0,
+      "vat": 23,
+      "brutto": 221.4
+    },
+    {
+      "nazwa": "produkt2",
+      "ilość": 6,
+      "netto": 40.0,
+      "vat": 23,
+      "brutto": 295.2
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "wysoka",
+    "inne": "dwie fotografie krzeseł w wierszach produktów, kod QR w prawym górnym rogu",
+    "rozdzielczość": "580x820"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "nazwa_podmiotu": "CLOUD PLANET SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+  "adres": "DMOWSKIEGO 14 4A, 80-264 GDAŃSK",
+  "data": "2023-01-04",
+  "numer_dokumentu": "FVS/2/01/2023",
+  "wartość": null,
+  "NIP": "PL2040002259",
+  "kupujący_nazwa": "Symfonia sp. z o.o.",
+  "kupujący_adres": "Al. Jerozolimskie 132, 02-305 Warszawa, Polska",
+  "kupujący_NIP": "5262831503",
+  "IBAN": "PL63 7960 0846 8525 6439 5426 8257",
+  "metoda_płatności": "Przelew na rachunek bankowy",
+  "termin_płatności": "2023-01-11",
+  "produkty": [],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": true,
+    "ręczne_pismo": false,
+    "artefakty_skanu": true,
+    "tekst_na_obrazie": true,
+    "czytelność": "umiarkowana",
+    "inne": "zniekształcenie geometrii tekstu (efekt fali), dokument zawiera wyłącznie dane nagłówkowe – brak tabeli z produktami, dobry przypadek testowy na odporność OCR na zakrzywienia",
+    "rozdzielczość": "884x416"
+  }
+}

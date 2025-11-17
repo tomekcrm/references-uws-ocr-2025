@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "AZYL Przychodnia Weterynaryjna Edyta Michno",
+  "adres": "Horodniany 14E/1, 16-001 Kleosin",
+  "data": "2024-07-31",
+  "numer_dokumentu": "3/07/2024",
+  "wartość": "2603.00",
+  "NIP": "9661679796",
+  "kupujący_nazwa": "FUNDACJA KOTKOWO",
+  "kupujący_adres": "UL. PIŁSUDSKIEGO 26,31, 15-446 BIAŁYSTOK",
+  "kupujący_NIP": "966 201 8446",
+  "IBAN": "021160220000000035504912",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2024-08-14",
+  "produkty": [
+    {
+      "nazwa": "Usługa weterynaryjna",
+      "ilość": 1,
+      "netto": 2410.19,
+      "vat": 8,
+      "brutto": 2603.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo wysoka",
+    "inne": "biała kartka, dobrze oświetlona, druk z programu Klinika XP, obecna specyfikacja zwierzęcia",
+    "rozdzielczość": "868x768"
+  }
+}

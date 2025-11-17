@@ -1,0 +1,40 @@
+{
+  "nazwa_podmiotu": "Firma ABC",
+  "adres": "ul. Szara 2, 44-655 Katowice",
+  "data": "2019-09-28",
+  "numer_dokumentu": "FV 1/09/2019",
+  "wartość": "15953.10",
+  "NIP": "6720980729",
+  "kupujący_nazwa": "Produkcja Sp. z o.o.",
+  "kupujący_adres": "ul. Stawowa 38, 00-867 Warszawa",
+  "kupujący_NIP": "9377424178",
+  "IBAN": "28 1020 1127 0132 6987 0317 2204",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2019-10-05",
+  "produkty": [
+    {
+      "nazwa": "Oprogramowanie",
+      "ilość": 1,
+      "netto": 12960.00,
+      "vat": 23,
+      "brutto": 15940.80
+    },
+    {
+      "nazwa": "Dostawa",
+      "ilość": 1,
+      "netto": 10.00,
+      "vat": 23,
+      "brutto": 12.30
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo wysoka",
+    "inne": "znak wodny FakturaXL, kod QR, informacja o rabacie 20% dla jednej pozycji, dane odbiorcy i nabywcy osobno",
+    "rozdzielczość": "765x541"
+  }
+}

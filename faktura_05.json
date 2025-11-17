@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "GABINET WETERYNARYJNY lek. wet. Katarzyna Rzepniewska",
+  "adres": "ul. Kazanowskiego 15B, 17-100 Bielsk Podlaski",
+  "data": "2024-07-30",
+  "numer_dokumentu": "70/07/2024",
+  "wartość": "180.00",
+  "NIP": "718-204-95-98",
+  "kupujący_nazwa": "Fundacja Kotkowo",
+  "kupujący_adres": "Piłsudskiego 26/31, 15-446 Białystok",
+  "kupujący_NIP": "966-201-84-46",
+  "IBAN": "60124025531111001035945270",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2024-08-29",
+  "produkty": [
+    {
+      "nazwa": "Usługa wet. Sterylizacja kotki p. Leciak",
+      "ilość": 1,
+      "netto": 166.67,
+      "vat": 8,
+      "brutto": 180.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": true,
+    "tekst_na_obrazie": true,
+    "czytelność": "średnia",
+    "inne": "lekko nierówne oświetlenie, niebieski filtr ze zdjęcia, stempel",
+    "rozdzielczość": "768x798"
+  }
+}

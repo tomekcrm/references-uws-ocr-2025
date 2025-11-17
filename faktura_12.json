@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "MARTEX sp. z o.o.",
+  "adres": "ul. Niegolewskich 15, 00-000 Warszawa",
+  "data": "2016-09-25",
+  "numer_dokumentu": "25/2016",
+  "wartość": "3075.00",
+  "NIP": "000-000-00-00",
+  "kupujący_nazwa": "Kurt sp. z o.o.",
+  "kupujący_adres": "ul. Krzyk 1, 11-111 Łódź",
+  "kupujący_NIP": "111-111-11-11",
+  "IBAN": "00 0000 0000 0000 0000 0000 0000",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2016-10-25",
+  "produkty": [
+    {
+      "nazwa": "Abonament za informatyczną opiekę serwisową",
+      "ilość": 1,
+      "netto": 2500.00,
+      "vat": 23,
+      "brutto": 3075.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "wysoka",
+    "inne": "czarno-biała faktura z prostym układem tabelarycznym, wszystkie dane maszynowo wpisane, brak podpisów",
+    "rozdzielczość": "720x662"
+  }
+}

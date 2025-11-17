@@ -1,0 +1,40 @@
+{
+  "nazwa_podmiotu": "Moja Firma Sp. z o.o.",
+  "adres": "ul. Nowogrodzka 33, 00-427 Warszawa",
+  "data": "2021-10-26",
+  "numer_dokumentu": "358",
+  "wartość": "922.50",
+  "NIP": "54755224",
+  "kupujący_nazwa": "ABC Klient Sp. z o.o.",
+  "kupujący_adres": "ul. Książęca 3/38, 05-137 Wieliszew",
+  "kupujący_NIP": "6452678801",
+  "IBAN": "PL1234567890",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2021-11-09",
+  "produkty": [
+    {
+      "nazwa": "moja usługa",
+      "ilość": 1,
+      "netto": 500.00,
+      "vat": 23,
+      "brutto": 615.00
+    },
+    {
+      "nazwa": "mój produkt",
+      "ilość": 1,
+      "netto": 250.00,
+      "vat": 23,
+      "brutto": 307.50
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo wysoka",
+    "inne": "nowoczesny układ faktury, duża czcionka, kontrastowy wydruk, branding invo24.pl",
+    "rozdzielczość": "686x707"
+  }
+}

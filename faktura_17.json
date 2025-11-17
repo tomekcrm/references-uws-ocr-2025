@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Netventure Sp. z o.o.",
+  "adres": "ul. Ojcowska 3/1, 02-918 Warszawa",
+  "data": "2019-12-21",
+  "numer_dokumentu": "FA/1/12/2019/DEMO",
+  "wartość": "599.00",
+  "NIP": "521-35-53-406",
+  "kupujący_nazwa": "Contoso S.A.",
+  "kupujący_adres": "ul. Puławska 15, 02-515 Warszawa",
+  "kupujący_NIP": "521-35-53-406",
+  "IBAN": "17 1240 1109 1111 0010 3085 6526",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2019-12-28",
+  "produkty": [
+    {
+      "nazwa": "Koszt uczestnictwa",
+      "ilość": 1,
+      "netto": 486.99,
+      "vat": 23,
+      "brutto": 599.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo wysoka",
+    "inne": "faktura z programu SYSKONF, wyraźny układ tabelaryczny, widoczny ID uczestnika",
+    "rozdzielczość": "1054x768"
+  }
+}

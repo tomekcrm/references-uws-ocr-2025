@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Restauracja Polonia",
+  "adres": "POLONIA 89-400 Sępólno Krajeńskie, ul. Rynkowa 23",
+  "data": "2020-08-19",
+  "numer_dokumentu": "62/H/20",
+  "wartość": "100.00",
+  "NIP": "555-101-26-45",
+  "kupujący_nazwa": "Fundacja Lead Group",
+  "kupujący_adres": "ul. 27-go Stycznia 9, 34-120 Andrychów",
+  "kupujący_NIP": "5512642052",
+  "IBAN": "",
+  "metoda_płatności": "gotówka",
+  "termin_płatności": "",
+  "produkty": [
+    {
+      "nazwa": "Usługa hotelowa",
+      "ilość": 1,
+      "netto": 92.59,
+      "vat": 8,
+      "brutto": 100.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": true,
+    "rozmycie": false,
+    "ręczne_pismo": true,
+    "artefakty_skanu": true,
+    "tekst_na_obrazie": true,
+    "czytelność": "średnia",
+    "inne": "ręcznie wypełniona faktura papierowa, widoczne przetarcia i odręczne pismo, format pionowy, obrót o 90 stopni",
+    "rozdzielczość": "768x1024"
+  }
+}

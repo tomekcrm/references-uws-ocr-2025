@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "CRONUS, London RC.",
+  "adres": "Kensington Street, 22, London, N12 5XY, Wielka Brytania",
+  "data": "2015-11-16",
+  "numer_dokumentu": "SOI00000002",
+  "wartość": "2750.00",
+  "NIP": "777777777",
+  "kupujący_nazwa": "Filtry Polskie, Mr. Jim Stewart",
+  "kupujący_adres": "ul. Wodna 25, Orneta, GU7 5GT, Wielka Brytania",
+  "kupujący_NIP": "582048936",
+  "IBAN": "PL27114020040000300201355387",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2015-11-30",
+  "produkty": [
+    {
+      "nazwa": "Umowa serwisowa 15/2011",
+      "ilość": 1,
+      "netto": 2500.0,
+      "vat": 10,
+      "brutto": 2750.0
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "wysoka",
+    "inne": "layout z wyraźnym podziałem sekcji; dolna stopka z danymi firmy",
+    "rozdzielczość": "1089x699"
+  }
+}

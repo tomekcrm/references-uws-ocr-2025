@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "PENSJONAT I RESTAURACJA \"NOWAK\" ŁUKASZ NOWAK",
+  "adres": "Łapsze Niżne",
+  "data": "2016-01-08",
+  "numer_dokumentu": "0002\\2016\\PEN",
+  "wartość": "3785.00",
+  "NIP": "735-239-93-35",
+  "kupujący_nazwa": "Prawo i Sprawiedliwość",
+  "kupujący_adres": "ul. Nowogrodzka 84/86, 02-018 Warszawa",
+  "kupujący_NIP": "521-31-53-806",
+  "IBAN": "07 1600 1358 0002 0307 6552 0001",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "2016-01-29",
+  "produkty": [
+    {
+      "nazwa": "USŁUGA CATERINGOWA",
+      "ilość": 1,
+      "netto": 3504.63,
+      "vat": 8,
+      "brutto": 3785.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": true,
+    "ręczne_pismo": true,
+    "artefakty_skanu": true,
+    "tekst_na_obrazie": true,
+    "czytelność": "średnia",
+    "inne": "niewielkie zakłócenia przy skanie, odręczny podpis i zakreślenie 'ORYGINAŁ/KOPIA'",
+    "rozdzielczość": "872x768"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Gabinet Weterynaryjny Emwet lek. wet. Monika Chojnowska",
+  "adres": "ul. Białostocka 4, 19-100 Mońki",
+  "data": "2024-07-31",
+  "numer_dokumentu": "FS/20240731/6",
+  "wartość": "900.00",
+  "NIP": "5431644935",
+  "kupujący_nazwa": "Fundacja Kotkowo",
+  "kupujący_adres": "ul. Al. Piłsudskiego 26, 15-286 Białystok",
+  "kupujący_NIP": "9662018446",
+  "IBAN": "87 1020 1332 0000 1702 1067 1875",
+  "metoda_płatności": "przelew",
+  "termin_płatności": "30 dni",
+  "produkty": [
+    {
+      "nazwa": "usługa weterynaryjna",
+      "ilość": 6,
+      "netto": 833.33,
+      "vat": 8,
+      "brutto": 900.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": true,
+    "tekst_na_obrazie": true,
+    "czytelność": "średnia",
+    "inne": "delikatne zagięcia papieru, lekkie cienie w tle, stempel",
+    "rozdzielczość": "793x768"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Cloud Planet Sp. z o.o.",
+  "adres": "Aleje Jerozolimskie 132, 02-305 Warszawa",
+  "data": "2022-12-15",
+  "numer_dokumentu": "1/12/2022",
+  "wartość": "100.00",
+  "NIP": "2040002259",
+  "kupujący_nazwa": "Jan Kowalski",
+  "kupujący_adres": "ul. Nowa 1/15",
+  "kupujący_NIP": "12345678",
+  "IBAN": "",
+  "metoda_płatności": "",
+  "termin_płatności": "",
+  "produkty": [
+    {
+      "nazwa": "Szkolenie",
+      "ilość": 1,
+      "netto": null,
+      "vat": null,
+      "brutto": 100.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": true,
+    "artefakty_skanu": true,
+    "tekst_na_obrazie": true,
+    "czytelność": "średnia",
+    "inne": "formularz papierowy z dużą ilością odręcznego tekstu, częściowo nieuzupełnione pola, wpisane ręcznie NIP, adres, miasto, data, kwota",
+    "rozdzielczość": "971x350"
+  }
+}

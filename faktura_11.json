@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Hurtownia Dewocjonalii i Książek S.C.",
+  "adres": "Partyzantów 8, 33-300 Nowy Sącz",
+  "data": "2019-03-13",
+  "numer_dokumentu": "78/2019",
+  "wartość": "2800.00",
+  "NIP": "734-29-46-706",
+  "kupujący_nazwa": "Parafia Zalasowa",
+  "kupujący_adres": "33-159 Zalasowa",
+  "kupujący_NIP": "",
+  "IBAN": "",
+  "metoda_płatności": "",
+  "termin_płatności": "",
+  "produkty": [
+    {
+      "nazwa": "Monstrancja",
+      "ilość": 1,
+      "netto": 2276.42,
+      "vat": 23,
+      "brutto": 2800.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": false,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo wysoka",
+    "inne": "brak daty wystawienia, tylko data realizacji; nie jest to klasyczna faktura VAT – raczej zamówienie z wyliczeniem VAT",
+    "rozdzielczość": "951x526"
+  }
+}

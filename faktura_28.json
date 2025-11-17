@@ -1,0 +1,33 @@
+{
+  "nazwa_podmiotu": "Agencja Reklamowa TOMART Jan Gorczyński",
+  "adres": "Bohaterów Warszawy 1, 48-300 Nysa",
+  "data": "2023-05-30",
+  "numer_dokumentu": "128/2023",
+  "wartość": "6150.00",
+  "NIP": "753-101-90-36",
+  "kupujący_nazwa": "SIM OPOLSKIE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+  "kupujący_adres": "Rynek 40, 48-300 Nysa",
+  "kupujący_NIP": "7532463135",
+  "IBAN": "0510501491000000050297067",
+  "metoda_płatności": "",
+  "termin_płatności": "",
+  "produkty": [
+    {
+      "nazwa": "Usługi reklamowe 5/2023 zgodnie z umową",
+      "ilość": 1,
+      "netto": 5000.00,
+      "vat": 23,
+      "brutto": 6150.00
+    }
+  ],
+  "uwagi_dotyczące_obrazu": {
+    "rotacja": false,
+    "rozmycie": false,
+    "ręczne_pismo": true,
+    "artefakty_skanu": false,
+    "tekst_na_obrazie": true,
+    "czytelność": "bardzo dobra",
+    "inne": "widoczny stempel wpływu z datą 31.05.2023, wpis ręczny z podpisem, czytelna struktura tabelaryczna, jednostka miary 'kpl.', brak daty płatności",
+    "rozdzielczość": "840x616"
+  }
+}
